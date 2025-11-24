@@ -1,0 +1,85 @@
+/* assets/css/style.css - Elegant minimal theme */
+
+:root{
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --accent: #6366f1;
+  --radius: 14px;
+}
+
+.theme-dark {
+  --bg: #0b1220;
+  --card: rgba(18,22,32,0.8);
+  --muted: #cbd5e1;
+  --accent: #7c93ff;
+}
+
+body {
+  background: var(--bg);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #0b1220;
+  transition: background .25s ease, color .25s ease;
+}
+
+.navbar-glass {
+  background: linear-gradient(180deg, rgba(255,255,255,0.8), rgba(255,255,255,0.6));
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(12,18,30,0.06);
+}
+
+.brand-mark {
+  width:44px;height:44px;border-radius:10px;
+  background: linear-gradient(135deg,var(--accent), #9f9cff);
+  display:flex;align-items:center;justify-content:center;color:white;font-weight:700;
+  box-shadow: 0 8px 24px rgba(99,102,241,0.12);
+}
+
+.card-glass{
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 12px 40px rgba(11,14,28,0.06);
+  border: 1px solid rgba(99,102,241,0.06);
+  transition: transform .18s ease;
+}
+.card-glass:hover{ transform: translateY(-6px); }
+
+.table thead { background: transparent; }
+.btn-primary { background: var(--accent); border: none; }
+
+.theme-dark body, .theme-dark .card-glass, .theme-dark .navbar-glass {
+  color: var(--muted);
+}
+.theme-dark .navbar-glass {
+  background: linear-gradient(180deg, rgba(11,14,20,0.6), rgba(11,14,20,0.45));
+  border: 1px solid rgba(255,255,255,0.04);
+}
+.theme-dark .card-glass {
+  background: linear-gradient(180deg, rgba(10,14,21,0.6), rgba(10,14,21,0.45));
+  border: 1px solid rgba(255,255,255,0.03);
+}
+
+.theme-dark table {
+    background-color: #1e1e1e !important;
+    color: #e0e0e0 !important;
+}
+
+.theme-dark table thead tr {
+    background-color: #2c2c2c !important;
+    color: #ffffff !important;
+}
+
+.theme-dark table tbody tr {
+    background-color: #1b1b1b !important;
+    color: #e0e0e0 !important;
+}
+
+.theme-dark table tbody tr:hover {
+    background-color: #2a2a2a !important;
+}
+
+.theme-dark table,
+.theme-dark table th,
+.theme-dark table td {
+    border-color: #444 !important;
+}
